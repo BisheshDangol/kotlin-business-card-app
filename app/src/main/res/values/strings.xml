@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="card_title">Android Developer Extraordinaire</string>
+    <string name="card_owner">Jennifer Doe</string>
+    <string name="mail">Mail</string>
+    <string name="emailAddress">\@BisheshDev</string>
+    <string name="email">bishesh01dangol@gmail.com</string>
+</resources>
