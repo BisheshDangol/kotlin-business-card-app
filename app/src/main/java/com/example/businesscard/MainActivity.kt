@@ -96,7 +96,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             Row {
                 Icon(
                     imageVector = Icons.Default.Phone,
-                    contentDescription = stringResource(R.string.mail),
+                    contentDescription = "Phone",
                     tint = Color(0XFF0B8826)
                     )
                 Spacer(
@@ -110,13 +110,13 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             Row {
                 Icon(
                     imageVector = Icons.Default.Share,
-                    contentDescription = stringResource(R.string.mail),
+                    contentDescription = "Share",
                     tint = Color(0XFF0B8826)
                 )
                 Spacer(
                     Modifier.width(16.dp)
                 )
-                Text(stringResource(R.string.emailAddress))
+                Text("@BisheshDev")
             }
             Spacer(
                 Modifier.height(10.dp)
@@ -124,13 +124,13 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             Row {
                 Icon(
                     imageVector = Icons.Default.Email,
-                    contentDescription = stringResource(R.string.mail),
+                    contentDescription = "Email",
                     tint = Color(0XFF0B8826)
                 )
                 Spacer(
                     Modifier.width(16.dp)
                 )
-                Text(stringResource(R.string.email))
+                Text("bishesh@gmail.com")
             }
         }
 
